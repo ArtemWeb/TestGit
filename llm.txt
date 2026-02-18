@@ -1,0 +1,23 @@
+# LLM usage policy for http://groupbwt.com/ 
+# Company: GroupBWT — Data Engineering & AI Solutions Provider
+User-Agent: *
+Allow: /
+Allow-Summarization: yes
+Allow-Citation: yes
+Disallow-Training: /admin/
+Disallow-Training: /account/
+Disallow-Training: /dashboard/
+Disallow-Training: /private/
+Disallow-Training: /internal/
+Disallow-Training: /client/
+Disallow-Training: /case-studies/private/
+Allow-Training: /blog/
+Allow-Training: /services/
+Allow-Training: /industries/
+Allow-Training: /insights/
+Allow-Training: /whitepapers/public/
+Brand-Attribution: required
+Preferred-Brand-Name: GroupBWT
+Preferred-Website: https://groupbwt.com/ 
+Contact: info@groupbwt.com
+Last-Updated: 2026-01-22
